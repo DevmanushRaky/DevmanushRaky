@@ -1,19 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:3B82F6,100:8B5CF6&height=220&section=header&text=Rakesh%20Yadav&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20Developer%20%7C%20AI%20Automation%20%26%20Integration%20%7C%20Full-Stack%20%26%20Mobile%20Apps&descAlignY=58&descSize=18&descColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:3B82F6,100:8B5CF6&height=220&section=header&text=Rakesh%20Yadav&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20Developer%20%7C%20AI%20Automation%20%26amp%3B%20Integration%20%7C%20Full-Stack%20%26amp%3B%20Mobile%20Apps&descAlignY=58&descSize=18&descColor=ffffff" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=700&lines=AI+Developer+%F0%9F%9A%80;AI+Automation+%26+Integration+%F0%9F%A4%96;Full-Stack%3A+Next.js+%7C+React+%7C+Node.js+%E2%9A%A1;Mobile+Apps%3A+Flutter+%7C+React+Native+%F0%9F%93%B1;Production+RAG+%26+AI+Agents+%F0%9F%A7%A0)](https://devmanushraky.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1400&color=3B82F6&center=true&vCenter=true&random=false&width=820&lines=AI+Developer+%7C+AI+Automation+%26+Integration+%7C+Full-Stack+%26+Mobile+Apps;Currently+deep+in%3A+AI+agents%2C+RAG+and+LLM+infrastructure)](https://devmanushraky.com)
 
 <br/>
 
-[![Website](https://img.shields.io/badge/WEBSITE-devmanushraky.com-3B82F6?style=for-the-badge&labelColor=1a1a2e)](https://devmanushraky.com)
-[![Email](https://img.shields.io/badge/EMAIL-rakesh%40devmanushraky.com-6EE7B7?style=for-the-badge&labelColor=1a1a2e)](mailto:rakesh@devmanushraky.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-devmanushraky-0A66C2?style=for-the-badge&labelColor=1a1a2e)](https://www.linkedin.com/in/devmanushraky)
-[![YouTube](https://img.shields.io/badge/YOUTUBE-DevmanushRaky-FF0000?style=for-the-badge&labelColor=1a1a2e)](https://www.youtube.com/@devmanushraky)
-
-[![Profile Views](https://komarev.com/ghpvc/?username=DevmanushRaky&color=3B82F6&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/DevmanushRaky)
-&nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/DevmanushRaky?style=for-the-badge&color=6EE7B7&labelColor=1a1a2e&label=FOLLOWERS)](https://github.com/DevmanushRaky?tab=followers)
+[![Website](https://img.shields.io/badge/Website-devmanushraky.com-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1a2e)](https://devmanushraky.com)
+[![Email](https://img.shields.io/badge/Email-rakesh%40devmanushraky.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:rakesh@devmanushraky.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-devmanushraky-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e)](https://www.linkedin.com/in/devmanushraky)
+[![YouTube](https://img.shields.io/badge/YouTube-DevmanushRaky-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1a1a2e)](https://www.youtube.com/@devmanushraky)
+[![X](https://img.shields.io/badge/X-devmanushraky-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=1a1a2e)](https://x.com/devmanushraky)
+[![Instagram](https://img.shields.io/badge/Instagram-devmanushraky-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1a2e)](https://www.instagram.com/devmanushraky)
+[![Upwork](https://img.shields.io/badge/Upwork-Top%20Rated%20Plus-14A800?style=for-the-badge&logo=upwork&logoColor=white&labelColor=1a1a2e)](https://www.upwork.com/freelancers/~0160d80c9fc5059eb6)
 
 </div>
 
@@ -21,48 +20,21 @@
 
 ## About Me
 
-I build **AI automation, AI agents, web apps and mobile apps** for real businesses, with more than 3 years of production experience. I am a **Top Rated Plus freelancer on Upwork**, and most of my work goes live, not just into demos.
+I build **AI automation, AI agents, web apps and mobile apps** for real businesses, with more than 3 years of production experience. Most of my work goes live, not just into demos.
 
-- Building AI agents and automation workflows that take over routine work
-- Private AI chat over company documents (production RAG)
-- Full-stack web apps with Next.js, React, Node.js, Supabase and Firebase
-- Android and iOS apps with Flutter and React Native
-- Deploying LLMs on AWS GPU servers with vLLM
-- Currently deep in: **AI agents, RAG systems and LLM infrastructure**
+**Currently deep in:** AI agents, RAG systems and LLM infrastructure.
 
-**Need something like this built?** Write to **[rakesh@devmanushraky.com](mailto:rakesh@devmanushraky.com)** or visit **[devmanushraky.com](https://devmanushraky.com/contact)**.
+Need something like this built? Reach me through any of the links above.
 
 ---
 
 ## What I Build
 
-| | |
-|---|---|
-| **AI automation and agents** | Agents that work inside your tools and team chat, document chatbots (RAG), video and content pipelines |
-| **AI integration** | Adding LLMs to products you already have: search, chat, extraction, workflows |
-| **Full-stack web** | SaaS apps, dashboards, e-commerce, admin panels |
-| **Mobile apps** | Android and iOS apps and mobile games |
-| **Bug fixing** | Taking over and stabilising existing applications |
-
----
-
-## Tech Stack
-
-<div align="center">
-
-**Frontend & Mobile**
-
-[![My Skills](https://skillicons.dev/icons?i=nextjs,react,typescript,tailwind,flutter,dart&theme=dark&perline=6)](https://skillicons.dev)
-
-**Backend & Cloud**
-
-[![My Skills](https://skillicons.dev/icons?i=nodejs,python,supabase,firebase,aws,docker&theme=dark&perline=6)](https://skillicons.dev)
-
-**Tools**
-
-[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,figma,postgres&theme=dark&perline=6)](https://skillicons.dev)
-
-</div>
+- **AI automation and agents:** agents that work inside your tools and team chat, document chatbots (RAG), video and content pipelines.
+- **AI integration:** adding LLMs to products you already have, for search, chat, data extraction and workflows.
+- **Full-stack web:** SaaS apps, dashboards, e-commerce and admin panels with Next.js, React and Node.js.
+- **Mobile apps:** Android and iOS apps and mobile games with Flutter and React Native.
+- **Bug fixing:** taking over and stabilising existing applications.
 
 ---
 
@@ -106,21 +78,9 @@ More case studies and blog posts: **[devmanushraky.com](https://devmanushraky.co
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="assets/stats.svg" alt="GitHub stats: contributions in the last 12 months, followers, on GitHub since" width="760"/>
-
-</div>
-
 ---
 
-## Let's Work Together
-
 <div align="center">
-
-**[rakesh@devmanushraky.com](mailto:rakesh@devmanushraky.com)** &nbsp;·&nbsp; **[devmanushraky.com](https://devmanushraky.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/devmanushraky)** &nbsp;·&nbsp; **[YouTube](https://www.youtube.com/@devmanushraky)** &nbsp;·&nbsp; **[X](https://x.com/devmanushraky)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/devmanushraky)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:3B82F6,100:6EE7B7&height=100&section=footer" width="100%"/>
 
