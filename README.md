@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:3B82F6,100:8B5CF6&height=220&section=header&text=Rakesh%20Yadav&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20Developer%20%7C%20AI%20Automation%20%26amp%3B%20Integration%20%7C%20Full-Stack%20%26amp%3B%20Mobile%20Apps&descAlignY=58&descSize=18&descColor=ffffff" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1400&color=3B82F6&center=true&vCenter=true&random=false&width=820&lines=AI+Developer+%7C+AI+Automation+%26+Integration+%7C+Full-Stack+%26+Mobile+Apps;Currently+deep+in%3A+AI+agents%2C+RAG+and+LLM+infrastructure)](https://devmanushraky.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1400&color=3B82F6&center=true&vCenter=true&random=false&width=820&lines=AI+Developer+%7C+AI+Automation+%26+Integration+%7C+Full-Stack+%26+Mobile+Apps;Currently+deep+in%3A+AI+agents%2C+RAG+and+LLM+infrastructure)](https://devmanushraky.com/?utm_source=github&utm_medium=social&utm_campaign=profile)
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-devmanushraky.com-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1a2e)](https://devmanushraky.com)
+[![Website](https://img.shields.io/badge/Website-devmanushraky.com-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1a2e)](https://devmanushraky.com/?utm_source=github&utm_medium=social&utm_campaign=profile)
 [![Email](https://img.shields.io/badge/Email-rakesh%40devmanushraky.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:rakesh@devmanushraky.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-devmanushraky-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e)](https://www.linkedin.com/in/devmanushraky)
 [![YouTube](https://img.shields.io/badge/YouTube-DevmanushRaky-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1a1a2e)](https://www.youtube.com/@devmanushraky)
@@ -74,7 +74,7 @@ Need something like this built? Reach me through any of the links above.
 | **vLLM Model Deployment** | AWS GPU servers running several LLMs at the same time |
 | **Multi-agent AI platform on AWS** | Production deployment of a multi-agent system (AWS, Docker) |
 
-More case studies and blog posts: **[devmanushraky.com](https://devmanushraky.com)**
+More case studies and blog posts: **[devmanushraky.com](https://devmanushraky.com/?utm_source=github&utm_medium=social&utm_campaign=profile)**
 
 ---
 
